@@ -15,3 +15,8 @@
 /* Required by the zsa/oryx module, which reports it to Keymapp as the firmware
    version.  This is the same fallback value the zsa/defaults module uses. */
 #define SERIAL_NUMBER "default/latest"
+
+/* Play the startup chime, and the matching one on entering the bootloader, two
+   octaves below QMK's default (E6 A6 E7), to be kinder to the dog. */
+#define STARTUP_SONG SONG(E__NOTE(_E4), E__NOTE(_A4), ED_NOTE(_E5))
+#define GOODBYE_SONG SONG(E__NOTE(_E5), E__NOTE(_A4), ED_NOTE(_E4))
